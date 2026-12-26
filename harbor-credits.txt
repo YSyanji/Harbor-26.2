@@ -1,0 +1,10 @@
+潮汐商港 · 人机皮肤来源 / Crew skin credits
+https://github.com/Zeg9/minetest-skins
+License: WTFPL, as listed in the upstream README for these textures.
+https://github.com/Zeg9/minetest-skins/blob/master/README
+http://www.wtfpl.net/txt/copying/
+Original filenames in skins/textures/:
+jmf: character_4.png, character_5.png, character_6.png, character_9.png
+Chinchow: character_12.png, character_13.png, character_14.png
+Stuart Jones: character_27.png
+Adapted from legacy 64×32 to 64×64 wide-arm UVs; mirrored limbs and omitted the hat overlay.
